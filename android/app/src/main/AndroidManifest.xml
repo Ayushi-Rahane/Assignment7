@@ -1,4 +1,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- This permission allows the app to connect to the internet to stream videos -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+
     <application
         android:label="assignment7"
         android:name="${applicationName}"
